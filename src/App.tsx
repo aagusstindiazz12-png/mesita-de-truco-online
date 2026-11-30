@@ -276,7 +276,7 @@ export default function App() {
             onClick={handleLeaveGame}
             className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#F5EFE6] whitespace-nowrap shrink-0 cursor-pointer hover:text-[#EAB64D] transition-colors"
           >
-            Café El Ancho
+            El Campito del Chacho
           </button>
 
           {/* Zone 2: Concise single-line navigation links */}
